@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Rifqi Abdullah</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #f4f4f4;
+            --accent-color: #f39c12;
+            --card-bg: #1e1e1e;
+        }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(18, 18, 18, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: var(--accent-color); }
+        .hero {
+            padding: 100px 5%;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero span { color: var(--accent-color); }
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+            color: #aaa;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin: 50px 0 30px;
+            color: var(--accent-color);
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 0 5%;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card h3 { margin-top: 0; color: var(--accent-color); }
+        .card-meta { font-size: 0.85rem; color: #888; margin-bottom: 10px; }
+        footer {
+            text-align: center;
+            padding: 40px 5%;
+            margin-top: 50px;
+            background-color: #0a0a0a;
+        }
+        .social-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Rifqi Abdullah</h2>
+        <nav>
+            <a href="#about">Tentang</a>
+            <a href="#portfolio">Pengalaman</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="about">
+        <h1>Halo, saya <span>Rifqi Abdullah</span></h1>
+        <p><i>"Rifqi isoh opo wae? Opo wae isoh, isoh rumangsa, ora rumangsa isoh." </i></p>
+        <p>Saya fotografer amatir, pengembang perangkat lunak, dan kreator yang sering dipanggil untuk berbagai pekerjaan - dari motret, ngedit, membuat script voice-over, hingga hal-hal kecil yang butuh ketelitian[cite: 3]. Sebagai siswa di SMA Unggulan CT ARSA Foundation, saya percaya bisa melakukan apa saja, asal mau belajar dan tetap bermanfaat bagi sekitar[cite: 5].</p>
+    </section>
+
+    <h2 class="section-title" id="portfolio">Pengalaman & Proyek</h2>
+    <div class="portfolio-grid">
+        
+        <div class="card">
+            <h3>Pria Panggilan Multitalenta</h3>
+            <p class="card-meta">Freelance Kreatif [cite: 38]</p>
+            <p>Julukan ini muncul karena saya sering diminta membantu dari dokumentasi acara, pengeditan video, pembuatan teaser, hingga proyek kreatif[cite: 38]. Saya juga terbiasa menangani tantangan teknis seperti debugging aplikasi berbasis Python dan JavaScript. Setiap tugas adalah kesempatan belajar[cite: 39].</p>
+        </div>
+
+        <div class="card">
+            <h3>Tutor Iqra'</h3>
+            <p class="card-meta">Yayasan CT ARSA FOUNDATION | 2 Tahun [cite: 8]</p>
+            <p>Bertugas sebagai tutor sekaligus dokumentator dalam program Layanan Mobil Iqra'[cite: 9]. Berkeliling memberikan layanan pendidikan gratis bagi anak-anak TK dan SD di daerah binaan[cite: 10].</p>
+        </div>
+
+        <div class="card">
+            <h3>Hari Santri Nasional 2024</h3>
+            <p class="card-meta">Yayasan CT ARSA FOUNDATION | Dokumentator [cite: 14]</p>
+            <p>Mendokumentasikan kegiatan bertema "Santri Sahabat Bumi" yang merupakan kolaborasi Iqra' CT Arsa Foundation dan Kebun Airnav Indonesia[cite: 15, 16].</p>
+        </div>
+
+        <div class="card">
+            <h3>LDK 2024</h3>
+            <p class="card-meta">SMA Unggulan CT ARSA Foundation | Dokumentator [cite: 18]</p>
+            <p>Mendokumentasikan kegiatan Latihan Dasar Kepemimpinan (LDK) selama 3 hari untuk melatih jiwa kepemimpinan dan kedisiplinan peserta didik[cite: 18, 19].</p>
+        </div>
+
+        <div class="card">
+            <h3>GEBRAG Ramadhan 1445 H</h3>
+            <p class="card-meta">Yayasan CT ARSA FOUNDATION | Dokumentator [cite: 24]</p>
+            <p>Gerakan Berbagi Ramadhan untuk menumbuhkan kepedulian sosial melalui kegiatan donasi dan distribusi bantuan kepada masyarakat[cite: 25, 26].</p>
+        </div>
+
+        <div class="card">
+            <h3>Pengabdian Masyarakat (PKM) UNS</h3>
+            <p class="card-meta">Matematika FMIPA UNS | Dokumentator [cite: 29]</p>
+            <p>Terlibat dalam kegiatan pendampingan dan pengembangan kapasitas UMKM pengrajin kayu di Boyolali dalam aspek manajemen dan pemasaran digital[cite: 30].</p>
+        </div>
+
+        <div class="card">
+            <h3>Yearbook Angkatan</h3>
+            <p class="card-meta">Atmaja Bentala | Fotografer & Editor | 1 Tahun [cite: 34]</p>
+            <p>Mendokumentasikan kenangan angkatan melalui sesi foto tematik. Bertanggung jawab atas pengambilan gambar, konsep visual, dan penyuntingan[cite: 35, 36].</p>
+        </div>
+
+        <div class="card">
+            <h3>Plesiranku</h3>
+            <p class="card-meta">Proyek Personal [cite: 46]</p>
+            <p>Menjadikan plesiran sebagai cara menemukan inspirasi. Saya belajar bahwa dokumentasi bukan sekadar menangkap gambar, tetapi menyimpan cerita di baliknya[cite: 46, 48].</p>
+        </div>
+
+    </div>
+
+    <footer id="contact">
+        <h2 style="color: var(--accent-color);">Mari Tetap Terhubung</h2>
+        <p>Hubungi saya untuk kolaborasi proyek visual, pembuatan website/aplikasi, atau sekadar bertukar pikiran.</p>
+        <div class="social-links">
+            <a href="mailto:rifqiabdullah@outlook.com">Email [cite: 50]</a>
+            <a href="https://instagram.com/abdulorangtampan_" target="_blank">Instagram [cite: 50]</a>
+            <a href="#">LinkedIn [cite: 50]</a>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.9rem; color: #666;">&copy; 2026 Rifqi Abdullah. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
