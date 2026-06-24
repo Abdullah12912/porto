@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifqi Abdullah | Portofolio Fotografi Dokumenter</title>
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="logo" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+                Rifqi Abdullah
+            </button>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <button class="nav-link" data-target="tentang">Tentang</button>
+                <button class="nav-link" data-target="karya">Karya</button>
+                <button class="nav-link" data-target="kontak">Kontak</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="app-root">
+        
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1591817414324-78965f740086?w=1800&h=1200&fit=crop&auto=format" alt="Documentary photography cover" class="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-sub">Documentary Photography · Sukoharjo, Indonesia</p>
+                <h1 class="hero-title">Merekam<br>Realita</h1>
+                <p class="hero-desc">Melihat apa yang ada, bukan apa yang ingin dilihat. Fotografi dokumenter tentang kehidupan nyata, pengabdian sosial, dan kemanusiaan.</p>
+            </div>
+            <button class="scroll-down-btn" id="scroll-down-btn">
+                <span>SCROLL</span>
+                <i class="fas fa-chevron-down animate-bounce"></i>
+            </button>
+        </section>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-val">8+</span>
+                    <span class="stat-lbl">Proyek Aktif</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-val">250+</span>
+                    <span class="stat-lbl">Foto Seri</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-val">2 Tahun</span>
+                    <span class="stat-lbl">Pengabdian Sosial</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-val">4+</span>
+                    <span class="stat-lbl">Kota Diliput</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Karya (Projects Grid) -->
+        <section id="karya" class="section-karya">
+            <div class="container">
+                <div class="karya-header">
+                    <div class="karya-title-wrap">
+                        <p class="karya-tag">Karya</p>
+                        <h2 class="karya-title">Proyek & Event</h2>
+                    </div>
+                    <!-- Categories Filter -->
+                    <div class="categories-filter" id="categories-filter">
+                        <!-- Dynamic buttons injected by app.js -->
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Dynamic cards injected by app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang (About) -->
+        <section id="tentang" class="section-tentang">
+            <div class="container grid-about">
+                <div class="about-info">
+                    <p class="about-tag">Tentang</p>
+                    <h2 class="about-title">Rifqi<br>Abdullah</h2>
+                    <div class="about-body">
+                        <p class="about-quote">"Rifqi isoh opo wae? Opo wae isoh, isoh rumangsa, ora rumangsa isoh."</p>
+                        <p>Saya fotografer amatir yang sering dipanggil untuk berbagai pekerjaan — dari motret, ngedit, sampai hal-hal kecil yang butuh ketelitian.</p>
+                        <p>Orang-orang memanggil saya <strong>“Pria Panggilan”</strong> karena saya terbiasa membantu di banyak bidang. Saya percaya bisa melakukan apa saja, asal mau belajar dan tetap bermanfaat bagi sekitar.</p>
+                    </div>
+                    <div class="about-actions">
+                        <button class="about-action-link" id="contact-action-btn">Hubungi Saya <i class="fas fa-arrow-up-right"></i></button>
+                        <a href="https://instagram.com/abdulorangtampan_" target="_blank" class="about-action-link"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+                <div class="about-image-wrap">
+                    <div class="about-image-container">
+                        <img src="https://images.unsplash.com/photo-1603840157154-c69b5a1afe4a?w=600&h=800&fit=crop&auto=format" alt="Rifqi Abdullah" class="about-img">
+                        <div class="about-img-overlay">
+                            <span>Sukoharjo, 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak (Footer) -->
+        <footer id="kontak" class="footer">
+            <div class="container grid-footer">
+                <div class="footer-left">
+                    <p class="footer-tag">Kontak</p>
+                    <h2 class="footer-title">Mari<br>Berkolaborasi</h2>
+                    <a href="mailto:rifqiabdullah@outlook.com" class="footer-email">
+                        <i class="far fa-envelope"></i> rifqiabdullah@outlook.com
+                    </a>
+                </div>
+                <div class="footer-right">
+                    <div class="social-links">
+                        <a href="https://instagram.com/abdulorangtampan_" target="_blank">Instagram</a>
+                        <a href="https://linkedin.com/in/rifqi-abdullah" target="_blank">LinkedIn</a>
+                        <a href="mailto:rifqiabdullah@outlook.com">Email</a>
+                    </div>
+                    <p class="footer-copy">© 2026 Rifqi Abdullah. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Detail Project Modal -->
+    <div id="project-modal" class="project-modal" aria-hidden="true">
+        <!-- Injected by app.js -->
+    </div>
+
+    <!-- Lightbox Overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox"><i class="fas fa-xmark"></i></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Zoomed View">
+        </div>
+    </div>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
